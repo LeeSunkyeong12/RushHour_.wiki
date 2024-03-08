@@ -27,16 +27,20 @@ curl -X POST https://{SERVER_URL}/api/login \
 #### Response
 ##### Response Elements
 
-| 파라미터          | 타입      | 필수여부 | 설명                  |
-| ------------- | ------- | ---- | ------------------- |
-| iflogin       | boolean | 필수   | 로그인 성공 여부           |
-| roomcode      | String  | 필수   | 각 id에 부여된 매장 코드     |
+| 파라미터          | 타입      | 필수여부 | 설명              |
+| ------------- | ------- | ---- | --------------- |
+| iflogin       | boolean | 필수   | 로그인 성공 여부       |
+| roomcode      | String  | 필수   | 각 id에 부여된 매장 코드 |
+| status        | String  | 필수   | 페이지 응답 HTTP 코드  |
+| statusmessage | String  | 필수   | 페이지 응답 결과       |
 
 ##### Response Syntax
 
 ```null
 {
-  "iflogin" : False,
-  "roomcode" : "rushhour"
+  "ifLogin" : False,
+  "roomCode" : "rushhour",
+  "status" : "200",
+  "statusMessage" : "Success"
 }
-```
+	```
