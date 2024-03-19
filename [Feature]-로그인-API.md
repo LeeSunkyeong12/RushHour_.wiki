@@ -4,7 +4,7 @@
 #### Request
 | 메서드  | 요청 URL     |
 | ---- | ---------- |
-| POST | /api/login |
+| POST | /api/v1/login |
 
 ##### Request Syntax
 ```null
