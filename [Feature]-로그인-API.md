@@ -36,11 +36,21 @@ curl -X POST https://{SERVER_URL}/api/login \
 
 ##### Response Syntax
 
-```null
+1. When succeed
+```json
 {
-  "ifLogin" : False,
+  "ifLogin" : True,
   "roomCode" : "rushhour",
   "status" : "200",
   "statusMessage" : "Success"
 }
-	```
+```
+
+2. When failed
+```json
+{
+  "ifLogin" : False,
+  "status" : "{statusCode}", // 공통 에러 포맷에 따름, `wiki` 참조
+  "statusMessage" : "{StatusMessage}" // 공통 에러 포맷에 따름, `wiki` 참조
+}
+```
