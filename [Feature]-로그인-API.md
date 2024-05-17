@@ -11,16 +11,16 @@
 curl -X POST https://{SERVER_URL}/api/login \
   -H "Authorization: {token}" \
   -d '{ \
-      	"id": "admin", \
-        "pw": "1234" \
+      	"user_id": "admin", \
+        "user_pw": "1234" \
       }'
 ```
 
 ##### Request Elements
 | 파라미터 | 타입     | 필수여부 | 설명     |
 | ---- | ------ | ---- | ------ |
-| id   | String | 필수   | 로그인 id |
-| pw   | String | 필수   | 비밀번호   |
+| user_id   | String | 필수   | 로그인 id |
+| user_pw   | String | 필수   | 비밀번호   |
 
 ---
 
