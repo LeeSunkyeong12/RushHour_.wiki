@@ -11,7 +11,7 @@
 curl -X POST https://{SERVER_URL}/api/login \
   -H "Authorization: {token}" \
   -d '{ \
-      	"roomCode": "rushhour",
+      	"roomCode": "rm01",
       }'
 ```
 
